@@ -116,15 +116,16 @@ function SalesPage() {
       <main id="inicio" data-testid={ready ? "sales-ready" : "sales-loading"}>
         <section className="hero section-container">
           <div className="hero-copy">
+            <span className="eyebrow">DOS ESPACIOS, UNA SOLA CUENTA</span>
             <h1>
               Tu dinero, <span>más claro.</span>
               <br />
               Tu vida, más tranquila.
             </h1>
             <p>
-              Lo personal por un lado. Tu negocio por otro.
-              <br className="desktop-break" /> Todo lo que necesitas para entender tu dinero
-              <br className="desktop-break" /> y dar el siguiente paso con confianza.
+              Con Cada Menudo tienes Personal y Business.
+              <br className="desktop-break" /> Usa uno, el otro o ambos, según lo que necesites.
+              <br className="desktop-break" /> Tu vida y tu negocio, cada uno en su espacio.
             </p>
             <div className="hero-actions">
               <a href={REGISTER_URL} className="button primary">
@@ -184,9 +185,9 @@ function SalesPage() {
               <span>Para lo que viene.</span>
             </h2>
             <p>
-              No todo tu dinero tiene el mismo propósito.
+              Personal y Business están incluidos en tu cuenta.
               <br />
-              Por eso, cada parte de tu vida tiene su propio espacio.
+              Tú decides cuál usar: uno, el otro o ambos.
             </p>
           </div>
           <div className="product-grid">
@@ -307,7 +308,7 @@ function SalesPage() {
             <h2>
               Un solo precio.
               <br />
-              <span>Todo incluido.</span>
+              <span>Ambos espacios incluidos.</span>
             </h2>
             <p>
               Prueba gratis Cada Menudo durante {PRICING.trialDays} días.
@@ -356,6 +357,9 @@ function SalesPage() {
             <div className="includes-panel">
               <h4>Tu primer paso incluye</h4>
               <ul>
+                <li>
+                  <CircleCheck size={17} /> Personal y Business en una sola cuenta
+                </li>
                 <li>
                   <CircleCheck size={17} /> Prueba gratuita para nuevos usuarios
                 </li>
@@ -414,6 +418,10 @@ function SalesPage() {
           </div>
           <div className="faq-list">
             {[
+              {
+                q: "¿Tengo que elegir entre Personal y Business?",
+                a: "No. Tu cuenta incluye ambos espacios por un solo precio. Puedes usar Personal, Business o ambos, según lo que más te convenga.",
+              },
               {
                 q: "¿Cuál es la diferencia entre Personal y Business?",
                 a: "Personal te ayuda a organizar ingresos, gastos, presupuestos, metas de ahorro y finanzas familiares. Business está enfocado en los gastos de tu negocio, sus recibos y la preparación de información para tu contador.",
